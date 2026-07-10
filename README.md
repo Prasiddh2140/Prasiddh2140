@@ -79,8 +79,6 @@ I'm a first-year Computer Science Engineering student focused on building a stro
 
 # 📊 GitHub Stats
 
-Replace YOUR_USERNAME below with Prasiddh2140 in the GitHub stats URLs.
-
 ```md
 https://github-readme-stats.vercel.app/api?username=Prasiddh2140
 https://streak-stats.demolab.com?user=Prasiddh2140
