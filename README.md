@@ -16,7 +16,7 @@ I enjoy building practical AI applications, strengthening my DSA skills, and sol
 
 # 👨‍💻 About Me
 
-I'm a first-year Computer Science Engineering student focused on building a strong foundation in software engineering while exploring Artificial Intelligence, Machine Learning and Full Stack Development.
+I'm a second-year Computer Science Engineering student focused on building a strong foundation in software engineering while exploring Artificial Intelligence, Machine Learning and Full Stack Development.
 
 ## 🚀 Current Focus
 
