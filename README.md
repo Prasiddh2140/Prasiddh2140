@@ -10,7 +10,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/prasiddh-singh-061a81371">
+<a href="https://www.linkedin.com/in/prasiddh-narayan-singh-061a81371/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/Prasiddh2140">
