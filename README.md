@@ -190,6 +190,8 @@ Completed a series of applied machine learning projects covering data preprocess
 | **AWS** | Student Builder Group Leader |
 | **GeeksforGeeks** | Campus Mantri |
 | **Google Solution Challenge 2026** | Participant |
+|Hack n Hills| Top 500 among 15,000 Participant|
+|Eurogrip Tire Challenge| Submitted my report as a business analyst for their company|
 
 ---
 
