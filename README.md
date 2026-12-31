@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Prasiddh Singh</h1>
+<h1>Prasiddh Narayan Singh</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=Computer+Science+Engineering+Student;AI%2FML+Engineer+in+Progress;Voice+AI+%C2%B7+RAG+%C2%B7+Machine+Learning+%C2%B7+Software+Engineering;Building+Low-Latency+%26+Reliable+Intelligent+Systems" alt="Prasiddh Singh — AI/ML Engineer in Progress" />
 
@@ -190,9 +190,9 @@ Completed a series of applied machine learning projects covering data preprocess
 | **AWS** | Student Builder Group Leader |
 | **GeeksforGeeks** | Campus Mantri |
 | **Google Solution Challenge 2026** | Participant |
-|Hack n Hills| Top 500 among 15,000 Participant|
-|Eurogrip Tire Challenge| Submitted my report as a business analyst for their company|
-|LearnTube| Got the recognition of top 1000 performer from their side backed by Google For Startups|
+|**Hack n Hills**| Top 500 among 15,000 Participant|
+|**Eurogrip Tire Challenge**| Submitted my report as a business analyst for their company|
+|**LearnTube**| Got the recognition of top 1000 performer from their side backed by Google For Startups|
 
 ---
 
